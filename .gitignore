@@ -1,0 +1,32 @@
+# Keil / EIDE build outputs and temporary files
+firmware/PROJECT/build/
+firmware/PROJECT/bin/
+firmware/PROJECT/obj/
+firmware/PROJECT/out/
+firmware/PROJECT/*.map
+firmware/PROJECT/*.lst
+firmware/PROJECT/*.o
+firmware/PROJECT/*.d
+firmware/PROJECT/*.crf
+firmware/PROJECT/*.axf
+firmware/PROJECT/*.hex
+firmware/PROJECT/*.bin
+firmware/PROJECT/*.lnp
+firmware/PROJECT/*.dep
+firmware/PROJECT/*.bak
+firmware/PROJECT/*.uvguix.*
+firmware/PROJECT/*.uvgui.*
+firmware/PROJECT/*.uvopt.saved_uv4
+firmware/PROJECT/JLinkSettings.ini
+firmware/PROJECT/Target 1.BAT
+
+# IDE / tool caches
+firmware/PROJECT/.eide/
+firmware/PROJECT/.vscode/
+firmware/PROJECT/.cmsis/
+firmware/PROJECT/DebugConfig/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
