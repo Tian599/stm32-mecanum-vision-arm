@@ -14,6 +14,15 @@
 
 ---
 
+## 演示与实物
+
+<p align="center">
+  <img src="docs/images/robot-demo.jpg" alt="实物小车与夹爪抓取" width="48%">
+  <img src="docs/images/cad-assembly.jpg" alt="SolidWorks 装配模型" width="48%">
+</p>
+
+<p align="center"><em>左：实物与夹爪夹取状态；右：SolidWorks 装配模型</em></p>
+
 ## 项目简介
 
 麦克纳姆轮底盘可以独立控制 `vx / vy / ω` 三个自由度，适合在狭窄场地内做平移对准。本项目将“看—想—动”串成一个闭环：
@@ -131,6 +140,9 @@ TIM6 控制循环
 ├─ LICENSE
 ├─ .gitignore
 ├─ docs/
+│  ├─ images/
+│  │  ├─ robot-demo.jpg        # 实物与夹取状态
+│  │  └─ cad-assembly.jpg      # SolidWorks 装配模型
 │  ├─ hardware.md              # 硬件接口与接线
 │  └─ command-reference.md     # 蓝牙/视觉/串口指令说明
 ├─ firmware/                   # Keil MDK 工程与 STM32 源码
